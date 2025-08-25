@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickSpace</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header style="margin-bottom: 80px">
+      <div class="container">
+        <nav data-aos="fade-down"
+          class="d-flex justify-content-between mt-4 align-items-center px-3 position-relative"
+        >
+          <div class="logo">
+           <a href="/index.html"> <img src="assets/Logo.png" alt="" /></a>
+          </div>
+          <div class="d-none d-lg-block">
+            <ul
+              class="d-flex gap-5 fw-semibold align-items-center list-unstyled m-0"
+            >
+              <a href="home.html" style="text-decoration: none; color: black;"><li>Home</li></a>
+              <a href="about.html" style="text-decoration: none; color: black;"><li>About Us</li></a>
+              <a href="service.html" style="text-decoration: none; color: black;"><li>Service</li></a>
+              <a href="blog.html" style="text-decoration: none; color: black;"><li>Blog</li></a>
+              <a href="contact.html" style="text-decoration: none; color: black;"><li>Contact</li></a>
+            </ul>
+          </div>
+          <div class="d-none d-lg-block">
+            <button
+              class="px-4 py-3 rounded-4 text-white"
+              style="border: none; background-color: #3921f5"
+            >
+              Get Started Free
+            </button>
+          </div>
+          <button
+            class="d-lg-none border-0 bg-transparent fs-3"
+            id="hamburgerBtn"
+          >
+            ☰
+          </button>
+          <div id="mobileMenu" class="d-lg-none">
+            <ul>
+              <a href="home.html" style="text-decoration: none; color: black;"><li>Home</li></a>
+              <a href="about.html" style="text-decoration: none; color: black;"><li>About Us</li></a>
+              <a href="service.html" style="text-decoration: none; color: black;"><li>Service</li></a>
+              <a href="blog.html" style="text-decoration: none; color: black;"><li>Blog</li></a>
+              <a href="contact.html" style="text-decoration: none; color: black;"><li>Contact</li></a>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="container px-4" style="margin-top: 80px">
+        <div
+          class="row justify-content-center align-items-center d-flex flex-column flex-md-row"
+        >
+          <div data-aos="fade-right"
+            class="d-flex flex-column col-12 col-md-6 text-center text-md-start"
+          >
+            <h1 class="display-3 fw-bold">
+              Smart-Thinking & Innovative Solution.
+            </h1>
+            <p class="lead mt-3 mb-4">
+              Class aptent taciti sociosqu ad litora torquent conubia nostra
+              inceptos himenaeos. Donec tristique nibh ipsum dignissim.
+            </p>
+            <div
+              class="d-flex gap-3 flex-column flex-sm-row justify-content-center justify-content-md-start"
+            >
+              <button
+                class="px-4 py-3 rounded-4 text-white"
+                style="border: none; background-color: #3921f5"
+              >
+                Discover More
+              </button>
+              <button
+                style="border: none; background-color: white"
+                class="fw-semibold d-flex align-items-center justify-content-center gap-2"
+              >
+                Explore Service
+                <i class="fa fa-arrow-right"></i>
+              </button>
+            </div>
+            <div
+              class="d-flex align-items-center gap-3 mt-4 flex-column flex-sm-row flex-wrap justify-content-center justify-content-md-start"
+            >
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa fa-check text-primary"></i>
+                Get 15 days Free trial
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa fa-check text-primary"></i>
+                No credit card required
+              </div>
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa fa-check text-primary"></i>
+                Cancel anytime
+              </div>
+            </div>
+          </div>
+          <div data-aos="fade-up"
+            class="position-relative col-12 col-md-6 d-flex flex-column align-items-center mt-5 mt-md-0"
+          >
+            <div
+              class="d-flex flex-column flex-sm-row justify-content-center gap-3"
+            >
+              <img class="img-fluid" src="assets/Card 01.png" alt="" />
+              <img
+                class="shadow z-3 img-fluid"
+                src="assets/Card 02.png"
+                alt=""
+              />
+            </div>
+            <img
+              class="shadow rounded-4 img-fluid mt-3 mt-md-0"
+              src="assets/Card 03.png"
+              alt=""
+            />
+          </div>
+        </div>
+        <div
+          class="d-flex flex-wrap align-items-center justify-content-between gap-4 ps-2 ps-md-0"
+          style="margin-top: 80px"
+        >
+          <img class="img-fluid" src="assets/image 01.png" alt="" data-aos="zoom-in" />
+          <img src="assets/image 02.png" alt="" class="img-fluid" data-aos="zoom-out" />
+          <img src="assets/image 03.png" class="img-fluid" alt="" data-aos="zoom-in" />
+          <img src="assets/image 04.png" alt="" class="img-fluid" data-aos="zoom-out" />
+        </div>
+      </div>
+    </header>
+    <div class="container px-md-4 pe-md-5" style="margin-top: 80px">
+      <div class="d-flex flex-column align-items-center">
+        <h1 class="text-center">How To Grow Your Business</h1>
+        <p class="text-center col-12 col-md-6 mt-2 mb-4">
+          Class aptent taciti sociosqu ad litora torquen conubia nostramase
+          inceptos himenaeo. Phasellus metus nisl euismod eget lorem.
+        </p>
+      </div>
+      <div class="d-flex gap-3 flex-column flex-md-row mt-4">
+        <div class="shadow d-flex flex-column align-items-center py-5 px-3" data-aos="fade-up-right">
+          <img width="60" src="assets/Icon.png" alt="" />
+          <h2 class="mt-4 text-center">Active User Analytics</h2>
+          <p class="text-secondary w-75 text-center mt-4">
+            Class aptent tacti sociosqu litora torquen conubia nostram.
+          </p>
+        </div>
+        <div class="shadow d-flex flex-column align-items-center py-5 px-3" data-aos="fade-down">
+          <img width="60" src="assets/Icon (1).png" alt="" />
+          <h2 class="mt-4 text-center">Smart Development</h2>
+          <p class="text-secondary w-75 text-center mt-4">
+            Class aptent tacti sociosqu litora torquen conubia nostram.
+          </p>
+        </div>
+        <div class="shadow d-flex flex-column align-items-center py-5 px-3" data-aos="fade-up-right">
+          <img width="60" src="assets/Icon (2).png" alt="" />
+          <h2 class="mt-4 text-center">User Interface</h2>
+          <p class="text-secondary w-75 text-center mt-4">
+            Class aptent tacti sociosqu litora torquen conubia nostram.
+          </p>
+        </div>
+      </div>
+      <p class="text-center mt-5">
+        Approx <span style="color: #3921f5">875+</span> team members ready to
+        online Support for you
+      </p>
+    </div>
+    <div class="container ps-md-3" style="margin-top: 120px">
+      <div class="row align-items-center justify-content-between px-2" data-aos="fade-up">
+        <div class="col-lg-5 d-flex flex-column gap-3">
+          <h2 class="fw-bold" style="font-size: 32px; line-height: 1.3">
+            Better Security To Better <br />
+            Protection An Experience <br />
+            Of Strength.
+          </h2>
+          <p class="text-muted">
+            Class aptent taciti sociosqu ad litora torquent conubia nostra
+            inceptos himenaeos. Donec tristique nibh ipsum dignissim.
+          </p>
+          <hr />
+          <div>
+            <h6 class="fw-bold">Well Organised User Interface</h6>
+            <p class="text-muted">
+              Etiam id euismod odio. Ut euismod sem a lacus fringilla.
+            </p>
+          </div>
+          <div>
+            <h6 class="fw-bold">Completely Bug Free</h6>
+            <p class="text-muted">
+              Cras eleifend leo ac varius tristique suspendisse.
+            </p>
+          </div>
+        </div>
+        <div
+          class="col-lg-5 mt-5 mt-lg-0 d-flex justify-content-center position-relative"
+        >
+          <div
+            class="position-absolute top-50 start-0 translate-middle-y d-none d-lg-block"
+            style="z-index: 1"
+          >
+            <img
+              src="assets/deals_graphic.png"
+              alt="Deals Graphic"
+              width="280"
+            />
+          </div>
+          <div
+            class="bg-white shadow rounded-4 py-5 px-4 d-flex flex-column align-items-center d-none d-md-block"
+            style="width: 350px; z-index: 2"
+          >
+            <img width="150" src="assets/image 1.png" alt="" />
+            <img
+              style="margin-top: 80px"
+              width="280"
+              src="assets/Cards.png"
+              alt=""
+            />
+            <h5 class="mt-4 fw-bold">Maximize Your Savings</h5>
+            <p class="mt-3 text-center text-muted fw-semibold">
+              Maximize Your Savings With Multiple <br />
+              Accounts for Different Occasions"
+            </p>
+            <button
+              class="btn btn-primary mt-4 w-100 py-3 fw-semibold"
+              style="background-color: #3921f5; border: none"
+            >
+              Log In
+            </button>
+            <button
+              class="btn mt-3 w-100 py-3 fw-semibold"
+              style="
+                border: 1px solid #3921f5;
+                color: #3921f5;
+                background: white;
+              "
+            >
+              Create Account
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div
+        class="d-flex flex-md-row flex-column justify-content-center px-3 "
+        style="margin-top: 50px"
+      >
+        <div
+          class="d-flex gap-4 align-items-center justify-content-center justify-content-md-start"
+        >
+          <img data-aos="fade-right"
+            src="assets/Wallet Screen.png"
+            width="50%"
+            alt=""
+            class="shadow d-none d-md-block"
+          />
+          <div class="d-flex flex-column gap-3">
+            <div data-aos="fade-down"
+              class="bg-white shadow px-3 py-4 d-flex flex-column justify-content-center"
+              style="border-radius: 15px; width: 220px"
+            >
+              <p>Total cashback</p>
+              <h4>$1,531</h4>
+              <p style="color: #31cd54">+5.4%</p>
+              <div class="d-flex pt-4" style="gap: 1px">
+                <img src="assets/Category icon.png" alt="" />
+                <img src="assets/amf.png" alt="" />
+                <img src="assets/ajsf.png" alt="" />
+              </div>
+              <div
+                style="
+                  background-color: #e2e2ea;
+                  width: 95%;
+                  height: 8px;
+                  margin-top: 15px;
+                  border-radius: 20px;
+                "
+              >
+                <div
+                  style="
+                    background-color: #a162f7;
+                    width: 75%;
+                    height: 8px;
+                    border-radius: 20px;
+                  "
+                ></div>
+              </div>
+            </div>
+            <div data-aos="fade-up"
+              class="d-flex flex-column gap-3 shadow px-3 py-3"
+              style="border-radius: 20px"
+            >
+              <h3 class="pt-2">$328</h3>
+              <p>
+                Spent this month
+                <span
+                  style="
+                    background-color: #e5f8eb;
+                    color: #00ba34;
+                    padding: 3px;
+                    border-radius: 5px;
+                    margin-left: 10px;
+                  "
+                  >56%
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="32"
+                    fill="#00ba34"
+                    viewBox="0 0 256 256"
+                  >
+                    <path
+                      d="M200,64V168a8,8,0,0,1-16,0V83.31L69.66,197.66a8,8,0,0,1-11.32-11.32L172.69,72H88a8,8,0,0,1,0-16H192A8,8,0,0,1,200,64Z"
+                    ></path>
+                  </svg>
+                </span>
+              </p>
+              <p
+                style="box-shadow: 0px 0px 1px 0px; padding: 5px 7px"
+                class="d-flex align-items-center justify-content-center"
+              >
+                All Spent Summary
+                <span style="margin-left: 10px; color: grey">></span>
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="d-flex flex-column justify-content-center px-4 px-md-0 mt-5 mt-md-0" data-aos="fade-up">
+          <h1>
+            Performance Is The Key To Most People Achieving A Better Future
+          </h1>
+          <p
+            class="my-3 pb-5"
+            style="border-bottom: 1px solid rgba(196, 190, 190, 0.538)"
+          >
+            Etiam euismod odio euismod lacus fringilla hendrer.
+          </p>
+        
+          <!-- Item 1 -->
+          <div
+            class="d-flex align-items-center justify-content-between pb-2"
+            style="border-bottom: 1px solid rgba(196, 190, 190, 0.538); cursor: pointer;"
+            data-bs-toggle="collapse"
+            data-bs-target="#itemOne"
+            aria-expanded="false"
+            aria-controls="itemOne"
+          >
+            <h5>Custom Tool Edit Application</h5>
+            <p>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="32" fill="#3921f5" viewBox="0 0 256 256">
+                <path
+                  d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"
+                ></path>
+              </svg>
+            </p>
+          </div>
+          <div id="itemOne" class="collapse">
+            <p class="pt-2">
+              Suspendisse mollis ligula dictum iaculis viverra nulla velit phauy
+              lorem ac scelerisque neque turpis.
+            </p>
+          </div>
+        
+          <!-- Item 2 -->
+          <div
+            class="d-flex align-items-center justify-content-between pb-2"
+            style="border-bottom: 1px solid rgba(196, 190, 190, 0.538); cursor: pointer;"
+            data-bs-toggle="collapse"
+            data-bs-target="#itemTwo"
+            aria-expanded="false"
+            aria-controls="itemTwo"
+          >
+            <h5 class="pt-4 pb-2">Built In Safety Chat Mode Enabled</h5>
+            <p class="pt-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="32" fill="#3921f5" viewBox="0 0 256 256">
+                <path
+                  d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"
+                ></path>
+              </svg>
+            </p>
+          </div>
+          <div id="itemTwo" class="collapse">
+            <p class="pt-2">
+              Chat mode ensures secure communication and privacy by default.
+            </p>
+          </div>
+        
+          <!-- Item 3 -->
+          <div
+            class="d-flex align-items-center justify-content-between pb-2"
+            style="border-bottom: 1px solid rgba(196, 190, 190, 0.538); cursor: pointer;"
+            data-bs-toggle="collapse"
+            data-bs-target="#itemThree"
+            aria-expanded="false"
+            aria-controls="itemThree"
+          >
+            <h5 class="pt-4 pb-2">Foster Trust Builds System Always</h5>
+            <p class="pt-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="32" fill="#3921f5" viewBox="0 0 256 256">
+                <path
+                  d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"
+                ></path>
+              </svg>
+            </p>
+          </div>
+          <div id="itemThree" class="collapse">
+            <p class="pt-2">
+              Trust is the foundation for long-term system growth and reliability.
+            </p>
+          </div>
+        
+          <!-- Item 4 -->
+          <div
+            class="d-flex align-items-center justify-content-between pb-2"
+            style="border-bottom: 1px solid rgba(196, 190, 190, 0.538); cursor: pointer;"
+            data-bs-toggle="collapse"
+            data-bs-target="#itemFour"
+            aria-expanded="false"
+            aria-controls="itemFour"
+          >
+            <h5 class="pt-4 pb-2">Create Auto Layouts In App Interface</h5>
+            <p class="pt-4">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="32" fill="#3921f5" viewBox="0 0 256 256">
+                <path
+                  d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"
+                ></path>
+              </svg>
+            </p>
+          </div>
+          <div id="itemFour" class="collapse show">
+            <p class="pt-2">
+              Auto layouts help apps adapt to different devices seamlessly.
+            </p>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+    <div style="margin-top: 120px; margin-bottom: 80px;" class="d-none d-md-block">
+      <div class="d-flex flex-column align-items-center">
+        <h1>Why will you Choose</h1>
+        <h1 class="mb-3">Our Application</h1>
+        <p class="m-0 text-center">
+          Class aptent taciti sociosqu ad litora torquen conubia nostramase
+        </p>
+        <p class="text-center">inceptos himenaeo. Phasellus metus nisl euismod eget lorem.</p>
+      </div>
+      <div class="d-flex justify-content-center">
+         <img src="assets/Review.png" alt="" class="mt-5">
+      </div>
+    </div>
+    <div class="container" style="margin-top: 120px;">
+      <div class="row justify-content-center px-3 gap-3 gap-md-0">
+        <div class="col-12 col-sm-6 col-md-3" data-aos="fade-down">
+          <div class="d-flex flex-column gap-4 py-5 px-3 bg-white shadow align-items-center text-center rounded-3 h-100">
+            <img src="assets/image 19.png" class="img-fluid" alt="Create Ideas" style="max-width: 80px;">
+            <h5 class="fw-bold">Create Ideas</h5>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Velit, aliquid!</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up">
+          <div class="d-flex flex-column gap-4 py-5 px-3 bg-white shadow align-items-center text-center rounded-3 h-100">
+            <img src="assets/image 23.png" class="img-fluid" alt="Awesome Design" style="max-width: 80px;">
+            <h5 class="fw-bold">Awesome Design</h5>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deleniti, amet?</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3" data-aos="fade-down">
+          <div class="d-flex flex-column gap-4 py-5 px-3 bg-white shadow align-items-center text-center rounded-3 h-100">
+            <img src="assets/image 24.png" class="img-fluid" alt="Grow Fast" style="max-width: 80px;">
+            <h5 class="fw-bold">Best Features</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque, obcaecati!</p>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-3" data-aos="fade-up">
+          <div class="d-flex flex-column gap-4 py-5 px-3 bg-white shadow align-items-center text-center rounded-3 h-100">
+            <img src="assets/image 26.png" class="img-fluid" alt="Achieve More" style="max-width: 80px;">
+            <h5 class="fw-bold">Easy Solution</h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo, earum!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="container" style="margin-top: 50px;">
+      <div class="d-flex justify-content-evenly align-items-center px-3">
+         <div class="d-flex flex-column" data-aos="fade-right">
+          <h1 class="fw-bold">Ready to Use Our App with no Hidden Malwar</h1>
+          <p class="mt-4 mb-5 text-secondary">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Expedita voluptas a eveniet aspernatur dolorem atque dolores, illum dolore.</p>
+          <input class="py-4 px-3 shadow" style="border: none; background-color: white;"  type="email" placeholder="Enter your email address">
+          <p class="my-4 text-secondary">Already a member? Sign in</p>
+         </div>
+         <div class="d-none d-md-block"><img src="assets/Image (7).png" alt=""></div>
+      </div>
+    </div>
+    <div style=" background-color: #3921f5; margin-top: 70px;" class="px-5" data-aos="fade-down"> 
+    <div class="container">
+    <h1 class="m-0 text-white text-center pt-5">We Help To GrowYour Business</h1>
+    <p class="m-0 text-white text-center pt-3 ">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati nesciunt debitis </p>
+    <p class="m-0 text-white text-center " style="padding-bottom: 60px;">harum quaerat enim et, asperiores cupiditate iste?</p>
+    <div  class="d-flex justify-content-between align-items-center flex-column flex-md-row pb-5">
+      <div class="d-flex flex-column align-items-center text-white"><h1>142</h1><p>New Features</p></div>
+      <div class="d-flex flex-column align-items-center text-white"><h1>28K</h1><p>App Download</p></div>
+      <div class="d-flex flex-column align-items-center text-white"><h1>53M</h1><p>Active Users</p></div>
+      <div class="d-flex flex-column align-items-center text-white"><h1>90%</h1><p>Positive Rate</p></div>
+
+    </div>
+    </div>
+  </div>
+  <div class="container" style="margin-top: 100px;">
+    <div class="d-flex flex-column flex-md-row align-items-center gap-2 gap-md-0 px-md-3 ">
+      <div style="width: 290px; background-color: white; border-radius: 30px;" class="shadow container" data-aos="fade-down">
+        <div class="d-flex algin-items-center justify-content-between pt-3 fw-semibold pb-4">
+          <p class="m-0">9:41</p>
+          <p class="m-0"><span><svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M168,72V200a8,8,0,0,1-16,0V72a8,8,0,0,1,16,0Zm-48,32a8,8,0,0,0-8,8v88a8,8,0,0,0,16,0V112A8,8,0,0,0,120,104ZM80,144a8,8,0,0,0-8,8v48a8,8,0,0,0,16,0V152A8,8,0,0,0,80,144ZM40,184a8,8,0,0,0-8,8v8a8,8,0,0,0,16,0v-8A8,8,0,0,0,40,184Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M140,204a12,12,0,1,1-12-12A12,12,0,0,1,140,204ZM237.08,87A172,172,0,0,0,18.92,87,8,8,0,0,0,29.08,99.37a156,156,0,0,1,197.84,0A8,8,0,0,0,237.08,87ZM205,122.77a124,124,0,0,0-153.94,0A8,8,0,0,0,61,135.31a108,108,0,0,1,134.06,0,8,8,0,0,0,11.24-1.3A8,8,0,0,0,205,122.77Zm-32.26,35.76a76.05,76.05,0,0,0-89.42,0,8,8,0,0,0,9.42,12.94,60,60,0,0,1,70.58,0,8,8,0,1,0,9.42-12.94Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M200,56H32A24,24,0,0,0,8,80v96a24,24,0,0,0,24,24H200a24,24,0,0,0,24-24V80A24,24,0,0,0,200,56Zm8,120a8,8,0,0,1-8,8H32a8,8,0,0,1-8-8V80a8,8,0,0,1,8-8H200a8,8,0,0,1,8,8ZM192,96v64a8,8,0,0,1-8,8H48a8,8,0,0,1-8-8V96a8,8,0,0,1,8-8H184A8,8,0,0,1,192,96Zm64,0v64a8,8,0,0,1-16,0V96a8,8,0,0,1,16,0Z"></path></svg></span></p>
+
+        </div>
+        <div class="d-flex align-items-center justify-content-between fw-semibold pb-3">
+          <p class="m-0 pt-1">
+            <span><img src="assets/62322980-portrait-of-thai-adult-beautiful-girl-relax-and-smile.jpg" style="border-radius: 50%; width: 40px; height: 45px;" alt=""></span><span class="ms-2">Welcome Jessika!</span>
+          </p>
+          <p class="m-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M168,224a8,8,0,0,1-8,8H96a8,8,0,1,1,0-16h64A8,8,0,0,1,168,224Zm53.81-48.06C216.25,166.38,208,139.33,208,104a80,80,0,1,0-160,0c0,35.34-8.26,62.38-13.81,71.94A16,16,0,0,0,48,200H208a16,16,0,0,0,13.8-24.06Z"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M216,130.16q.06-2.16,0-4.32l14.92-18.64a8,8,0,0,0,1.48-7.06,107.6,107.6,0,0,0-10.88-26.25,8,8,0,0,0-6-3.93l-23.72-2.64q-1.48-1.56-3-3L186,40.54a8,8,0,0,0-3.94-6,107.29,107.29,0,0,0-26.25-10.86,8,8,0,0,0-7.06,1.48L130.16,40Q128,40,125.84,40L107.2,25.11a8,8,0,0,0-7.06-1.48A107.6,107.6,0,0,0,73.89,34.51a8,8,0,0,0-3.93,6L67.32,64.27q-1.56,1.49-3,3L40.54,70a8,8,0,0,0-6,3.94,107.71,107.71,0,0,0-10.87,26.25,8,8,0,0,0,1.49,7.06L40,125.84Q40,128,40,130.16L25.11,148.8a8,8,0,0,0-1.48,7.06,107.6,107.6,0,0,0,10.88,26.25,8,8,0,0,0,6,3.93l23.72,2.64q1.49,1.56,3,3L70,215.46a8,8,0,0,0,3.94,6,107.71,107.71,0,0,0,26.25,10.87,8,8,0,0,0,7.06-1.49L125.84,216q2.16.06,4.32,0l18.64,14.92a8,8,0,0,0,7.06,1.48,107.21,107.21,0,0,0,26.25-10.88,8,8,0,0,0,3.93-6l2.64-23.72q1.56-1.48,3-3L215.46,186a8,8,0,0,0,6-3.94,107.71,107.71,0,0,0,10.87-26.25,8,8,0,0,0-1.49-7.06ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z"></path></svg>
+          </p>
+        </div>
+        <div class="d-flex justify-content-center mt-4">
+        <img src="assets/Account Balance.png" alt="">
+      </div>
+      <div class="d-flex mt-3 gap-5 justify-content-center mt-5">
+        <div class="d-flex flex-column align-items-center"><svg style="background-color: #3921f5; padding: 15px; border-radius: 50%;" xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="white" viewBox="0 0 256 256"><path d="M224,144v64a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V144a8,8,0,0,1,16,0v56H208V144a8,8,0,0,1,16,0Zm-101.66,5.66a8,8,0,0,0,11.32,0l40-40A8,8,0,0,0,168,96H136V32a8,8,0,0,0-16,0V96H88a8,8,0,0,0-5.66,13.66Z"></path></svg><span class="text-secondary" style="font-size: small;">Withdraw</span></div>
+
+        <div class="d-flex flex-column align-items-center"><svg style="background-color: #3921f5; padding: 15px; border-radius: 50%;"  xmlns="http://www.w3.org/2000/svg" width="50" height="50" fill="white" viewBox="0 0 256 256"><path d="M228.88,26.19a9,9,0,0,0-9.16-1.57L17.06,103.93a14.22,14.22,0,0,0,2.43,27.21L72,141.45V200a15.92,15.92,0,0,0,10,14.83,15.91,15.91,0,0,0,17.51-3.73l25.32-26.26L165,220a15.88,15.88,0,0,0,10.51,4,16.3,16.3,0,0,0,5-.79,15.85,15.85,0,0,0,10.67-11.63L231.77,35A9,9,0,0,0,228.88,26.19ZM175.53,208,92.85,135.5l119-85.29Z"></path></svg><span class="text-secondary" style="font-size: small;">Transfer</span></div>
+        <div class="d-flex flex-column align-items-center"><svg style="background-color: #3921f5; padding: 15px; border-radius: 50%;"  xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 24 24" fill="white" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallet-minimal-icon lucide-wallet-minimal"><path d="M17 14h.01"/><path d="M7 7h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14"/></svg><span class="text-secondary" style="font-size: small;">Transfer</span></div>
+
+      </div>
+      <div class="d-flex flex-column justify-content-center justify-content-center mt-5">
+        <p class="ms-3">Targeted Savings</p>
+        <img src="assets/card 1.png" alt="">
+      </div>
+
+<div>
+  <img class="ms-4" src="assets/recent transactions.png" alt="">
+</div>
+<div>
+  <img src="assets/bottom nav.png" alt="">
+</div>
+
+      </div>
+
+
+      <div class="position-relative" data-aos="fade-up">
+        <img class="img-fluid" src="assets/Light (2).png" alt="">
+        <img style="position: absolute; top: 0; right:1px;" class="d-none d-md-block" src="assets/image 3 (1).png" alt="" data-aos="fade-down">
+      </div>
+    </div>
+  </div>
+  <section>
+  <div class="container">
+<div class="d-flex flex-column align-items-center mx-auto text-center px-2" style="margin-top: 120px;">
+  <h1>What People Say</h1>
+  <p class="text-secondary  mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis iure hic eos aspernatur asto bistro nustro   cum quidem.</p>
+
+  <div class="d-flex flex-column flex-md-row justif-content-center row" style="margin-top: 80px;">
+    <div class="col-md-4 col-12" data-aos="fade-up">
+      <div class="d-flex flex-column align-items-center p-4">
+      <img src="assets/Image (8).png" width="100" alt="">
+      <p class="mt-4">"l really like that I can have all in one
+        place: I can send emails and text
+        messages, I can have live chat,
+        show pop-ups and push
+        notifications on my website and
+        create dynamic page content"</p>
+        <h5 class="mt-4">Jenny Wilson</h5>
+        <p class="text-secondary">Project Manager at Microsoft</p>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-12" data-aos="fade-down">
+      <div class="d-flex flex-column align-items-center shadow p-4">  
+      <img src="assets/Image (9).png" width="100" alt="">
+      <p class="mt-4">"l just simply love tools that make
+        my life easier! I have everything
+        that I need in one place, and that
+        allows our team to be more
+        organized and user-oriented."</p>
+        <h5 class="mt-4">Jenny Wilson</h5>
+        <p class="text-secondary">Project Manager at Microsoft</p>
+      </div>
+    </div>
+
+    <div class=" col-md-4 col-12 col-12" data-aos="fade-up">
+      <div class="d-flex flex-column align-items-center p-4">
+      <img src="assets/Image (10).png" width="100" alt="">
+      <p class="mt-4">"Very easy to use and set up
+        is simple. I can easily provide
+        live support to my website
+        visitors in real-time. It also
+        provides many integrations."</p>
+        <h5 class="mt-4">Jenny Wilson</h5>
+        <p class="text-secondary">Project Manager at Microsoft</p>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+<footer style="margin-top: 140px;background-color: #141f39;" class="pb-4">
+  <div class="container">
+    <div class="px-3">
+   <div style="padding-top: 70px; padding-bottom: 15px;"><img src="assets/Logo (1).png" alt=""></div>
+   <div class="d-flex flex-column flex-md-row justify-content-between row">
+      <div class="col-12 col-md-5">
+        <p class="pt-3 pb-1" style="color: #b4b6c4;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Molestias dolorum autem qui nostrum, cumque incidunt accusantiumatque!</p>
+        <p class="d-flex align-items-center gap-3">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#b4b6c4" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"></path></svg>
+          <span style="color: #b4b6c4;">(888) 1234-5678</span>
+        </p>
+        <p class="d-flex align-items-center gap-3">
+          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#b4b6c4" viewBox="0 0 256 256"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"></path></svg>
+          <span style="color: #b4b6c4;">info@example.com</span>
+        </p>
+        <div class="mt-4 d-flex gap-4 flex-wrap">
+        <img src="assets/image 01 (1).png" alt="">
+        <img class="mb-3 mb-md-0" src="assets/image 02 (1).png" alt="">
+      </div>
+      </div>
+      <div class="d-flex flex-column flex-md-row justify-content-between col-12 col-md-5" style="color:#b4b6c4;">
+        <div class="d-flex flex-column">
+           <h5 class="text-white">Usefull Links</h5>
+           <ul class="list-unstyled" style="line-height: 40px;">
+            <li>Features</li>
+            <li>About</li>
+            <li>Service</li>
+            <li>Team</li>
+           </ul>
+        </div>
+
+
+
+        <div class="d-flex flex-column">
+          <h5 class="text-white">Help & Support</h5>
+          <ul class="list-unstyled" style="line-height: 40px ;">
+           <li>Faq</li>
+           <li>Blog</li>
+           <li>Contact Us</li>
+           <li>Support</li>
+          </ul>
+       </div>
+
+
+
+       <div class="d-flex flex-column">
+        <h5 class="text-white">Resaurces</h5>
+        <ul class="list-unstyled" style="line-height: 40px;">
+         <li>Guides and resources</li>
+         <li>Teams</li>
+         <li>Tools</li>
+         <li>Support</li>
+        </ul>
+     </div>
+      </div>
+   </div>
+   <p class="mt-5 mb-0 d-flex justify-content-between" style="color: #b4b6c4;">
+    <span>© All Right Reserved.</span>
+    <span class="d-flex gap-4">
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#b4b6c4" viewBox="0 0 256 256"><path d="M176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24ZM128,176a48,48,0,1,1,48-48A48.05,48.05,0,0,1,128,176Zm60-96a12,12,0,1,1,12-12A12,12,0,0,1,188,80Zm-28,48a32,32,0,1,1-32-32A32,32,0,0,1,160,128Z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#b4b6c4" viewBox="0 0 256 256"><path d="M245.66,77.66l-29.9,29.9C209.72,177.58,150.67,232,80,232c-14.52,0-26.49-2.3-35.58-6.84-7.33-3.67-10.33-7.6-11.08-8.72a8,8,0,0,1,3.85-11.93c.26-.1,24.24-9.31,39.47-26.84a110.93,110.93,0,0,1-21.88-24.2c-12.4-18.41-26.28-50.39-22-98.18a8,8,0,0,1,13.65-4.92c.35.35,33.28,33.1,73.54,43.72V88a47.87,47.87,0,0,1,14.36-34.3A46.87,46.87,0,0,1,168.1,40a48.66,48.66,0,0,1,41.47,24H240a8,8,0,0,1,5.66,13.66Z"></path></svg>
+      <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#b4b6c4" viewBox="0 0 256 256"><path d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24ZM96,176a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0ZM88,96a12,12,0,1,1,12-12A12,12,0,0,1,88,96Zm96,80a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140Z"></path></svg>
+    </span>
+   </p>
+  </div>
+  </div>
+</footer>
+    
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      setTimeout(() => {
+        AOS.init();
+      }, 500);
+
+      
+    </script>
+    <script>
+      const hamburgerBtn = document.getElementById("hamburgerBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+    
+      hamburgerBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("open");
+      });
+    </script>
+    
+  </body>
+</html>
