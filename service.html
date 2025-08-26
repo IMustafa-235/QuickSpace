@@ -20,47 +20,84 @@
 
     <header style="margin-bottom: 80px;">
         <div class="container">
-          <nav
-            class="d-flex justify-content-between pt-4 align-items-center px-3 position-relative" data-aos="fade-down"
-          >
+          <nav data-aos="fade-down"
+          class="d-flex justify-content-between mt-4 align-items-center px-3 position-relative"
+        >
           <div class="logo">
-            <a href="/index.html"> <img src="assets/Logo.png" alt="" /></a>
-           </div>
-           <div class="d-none d-lg-block">
-             <ul
-               class="d-flex gap-5 fw-semibold align-items-center list-unstyled m-0"
-             >
-               <a href="/home.html" style="text-decoration: none; color: black;"><li>Home</li></a>
-               <a href="/about.html" style="text-decoration: none; color: black;"><li>About Us</li></a>
-               <a href="/service.html" style="text-decoration: none; color: #2a3fcc;"><li>Service</li></a>
-               <a href="/blog.html" style="text-decoration: none; color: black;"><li>Blog</li></a>
-               <a href="/contact.html" style="text-decoration: none; color: black;"><li>Contact</li></a>
-             </ul>
-           </div>
-            <div class="d-none d-lg-block">
-              <button
-                class="px-5 py-3 rounded-4 text-white"
-                style="border: none; background-color: #3921f5"
-              >
-               Try Free
-              </button>
-            </div>
+           <a href="/index.html"> <img src="assets/Logo.png" alt="" /></a>
+          </div>
+          <div class="d-none d-lg-block">
+            <ul class="d-flex gap-5 fw-semibold align-items-center list-unstyled m-0">
+              <li><a href="home.html" style="text-decoration: none; color: black;">Home</a></li>
+              <li><a href="about.html" style="text-decoration: none; color: black;">About Us</a></li>
+              <li class="service-dropdown" style="position: relative;">
+                <a href="service.html" style="text-decoration: none; color: #2a3fcc;">Service</a>
+                <ul class="dropdown-list">
+                  <li><a href="sDetails.html" style="text-decoration: none; color: black;">Serivce Details</a></li>
+                </ul>
+              </li>           
+              <li class="service-dropdown" style="position: relative;">
+                <a href="blog.html" style="text-decoration: none; color: black;">Blog</a>
+                <ul class="dropdown-list">
+                  <li><a href="bDetails.html" style="text-decoration: none; color: black;">Blog Details</a></li>
+                </ul>
+              </li>   
+
+
+
+
+              
+              <li><a href="contact.html" style="text-decoration: none; color: black;">Contact</a></li>
+            </ul>
+          </div>
+          <div class="d-none d-lg-block">
             <button
-              class="d-lg-none border-0 bg-transparent fs-3"
-              id="hamburgerBtn"
+              class="px-4 py-3 rounded-4 text-white"
+              style="border: none; background-color: #3921f5"
             >
-              ☰
+              Get Started Free
             </button>
-            <div id="mobileMenu" class="d-lg-none">
-              <ul>
-                <a href="home.html" style="text-decoration: none; color: black;"><li>Home</li></a>
-                <a href="about.html" style="text-decoration: none; color: black;"><li>About Us</li></a>
-                <a href="service.html" style="text-decoration: none; color: #2a3fcc;"><li>Service</li></a>
-                <a href="blog.html" style="text-decoration: none; color: black;"><li>Blog</li></a>
-                <a href="contact.html" style="text-decoration: none; color: black;"><li>Contact</li></a>
+          </div>
+          <button
+          class="d-lg-none border-0 bg-transparent fs-3"
+          id="hamburgerBtn"
+        >
+          ☰
+        </button>
+        
+        <div id="mobileMenu" class="d-lg-none">
+          <ul class="list-unstyled m-0 p-0">
+            <li><a href="home.html" style="text-decoration: none; color: black;">Home</a></li>
+            <li><a href="about.html" style="text-decoration: none; color: black;">About Us</a></li>
+            <li class="mobile-service-dropdown">
+              <a href="service.html" style="text-decoration: none; color: #2a3fcc;" id="mobileServiceBtn">
+                Service ▾
+              </a>
+              <ul class="mobile-dropdown-list list-unstyled m-0 p-0">
+                <li><a href="#" style="text-decoration: none; color: black;">Service Details</a></li>
               </ul>
-            </div>
-          </nav>
+            </li>       
+
+
+
+
+            <li class="mobile-service-dropdown">
+              <a href="service.html" style="text-decoration: none; color: black;" id="mobileServiceBtn">
+                Service ▾
+              </a>
+              <ul class="mobile-dropdown-list list-unstyled m-0 p-0">
+                <li><a href="#" style="text-decoration: none; color: black;">Blog Details</a></li>
+              </ul>
+            </li>       
+
+
+
+
+            <li><a href="contact.html" style="text-decoration: none; color: black;">Contact</a></li>
+          </ul>
+        </div>  
+        
+        </nav>
            
           <div class="d-flex flex-column flex-md-row justify-content-start align-items-center row px-3 ekormargin gap-4" data-aos="fade-right">
               <div class="col-12 col-md-4 d-none d-lg-block d-flex justify-content-center">
@@ -637,6 +674,13 @@
   
         hamburgerBtn.addEventListener("click", () => {
           mobileMenu.classList.toggle("open");
+        });
+      </script>
+      <script>
+        document.getElementById("mobileServiceBtn").addEventListener("click", function (e) {
+          e.preventDefault(); // link ka default action rokna
+          const dropdown = document.querySelector(".mobile-dropdown-list");
+          dropdown.style.display = dropdown.style.display === "block" ? "none" : "block";
         });
       </script>
     </body>
